@@ -1,0 +1,10 @@
+/* Preparadores: complementa el estilo de Productividad */
+#kp{grid-template-columns:repeat(6,minmax(0,1fr))}
+@media (max-width:1100px){#kp{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:640px){#kp{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#tbM td small{display:block;color:var(--ink-muted);font-size:12px;margin-top:1px}
+#tbM td b{font-weight:600}
+.pr-na{color:var(--ink-muted)}
+#perSel{min-width:240px}
+#modoSeg button.active{background:#1A1A1A;color:#fff;border-color:#1A1A1A}
+.pv-tw th.l,.pv-tw td.l{text-align:left}
